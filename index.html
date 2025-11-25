@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Push Notifications Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            margin: 10px 5px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        button:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+        #status {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #f0f0f0;
+            border-radius: 5px;
+        }
+        .info {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <h1>Push Notifications Demo</h1>
+
+    <div>
+        <button id="requestPermission">Request Permission</button>
+        <button id="subscribe" disabled>Subscribe to Push</button>
+        <button id="sendNotification" disabled>Send Test Notification</button>
+    </div>
+
+    <div id="status">
+        <strong>Status:</strong> <span id="statusText">Not initialized</span>
+    </div>
+
+    <div class="info">
+        <h3>How to use:</h3>
+        <ol>
+            <li>Click "Request Permission" to allow notifications</li>
+            <li>Click "Subscribe to Push" to register for push notifications</li>
+            <li>Click "Send Test Notification" to trigger a push notification</li>
+        </ol>
+    </div>
+
+    <script src="notification-component.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
